@@ -28,14 +28,14 @@
       "is_docker": true,
       "service_port": "8088",
       "releases": {
-        "1.2.5-14.10": {
-          "updated_at": "2026-11-27T16:11:00+0800",
+        "1.2.5-14.11": {
+          "updated_at": "2026-12-14T16:57:00+0800",
           "os_min_version": "0.9.0",
           "packages": {
             "all": {
               "download_url": "./cloud-printer/cloud-printer.fpk",
-              "sha256": "cd80975ad513e34f83cd08faceb38d2563963463f889a0899efda5b7bf35388b",
-              "size": 202263
+              "sha256": "88138ffa0d67045931b223d12c734358f8c68e796e54792b7afc05cdd1d3e8b6",
+              "size": 202269
             }
           }
         }
