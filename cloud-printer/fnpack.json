@@ -1,0 +1,45 @@
+{
+  "schema_version": "2",
+  "source_info": {
+    "name": "互维云+远程打印助手仓库",
+    "author": "tzi-shue",
+    "homepage": "https://github.com/tzi-shue/FnDepot",
+    "description": "互维云+远程打印助手 FnDepot 第三方应用源"
+  },
+  "apps": {
+    "cloud-printer": {
+      "display_name": "互维云+远程打印助手",
+      "desc": "一个针对 CUPS 开发的云打印系统，让你的老旧打印机也能支持微信小程序云打印。微信搜索「互维云+」即可找到小程序；Docker 内含专属云 ID，小程序扫码即可添加设备。管理页面：Host 模式经 NAS IP 的 8088/631/8080 端口访问，Bridge 模式可自定义宿主机端口，Macvlan 模式下容器拥有独立局域网 IP（http://容器IP:8088）。支持 USB 打印机直通、网络打印机自动发现，兼容 x86 与 ARM 架构。",
+      "platform": [
+        "all"
+      ],
+      "categories": [
+        "智能智控"
+      ],
+      "icon_url": "./cloud-printer/ICON.PNG",
+      "readme_url": "./cloud-printer/README.md",
+      "bug_report_url": "https://github.com/tzi-shue/FnDepot/issues",
+      "maintainer": "tzi-shue",
+      "maintainer_url": "https://github.com/tzi-shue/FnDepot",
+      "distributor": "tzi-shue",
+      "distributor_url": "https://github.com/tzi-shue/FnDepot",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": true,
+      "service_port": "8088",
+      "releases": {
+        "1.2.5-14.11": {
+          "updated_at": "2026-12-14T16:57:00+0800",
+          "os_min_version": "0.9.0",
+          "packages": {
+            "all": {
+              "download_url": "./cloud-printer/cloud-printer.fpk",
+              "sha256": "88138ffa0d67045931b223d12c734358f8c68e796e54792b7afc05cdd1d3e8b6",
+              "size": 202269
+            }
+          }
+        }
+      }
+    }
+  }
+}
